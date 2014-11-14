@@ -11,7 +11,7 @@ In addition, ds.oop allows you to write **significantly** less code. This transl
 
 ###Getting Started
 
-To get started include ds.oop.min.js
+To get started include [ds.oop.min.js](https://github.com/digital-synapse/ds.oop/blob/master/ds.oop.min.js)
 Creating a class is simple. Here are the minimal requirements to define a class:
 
 	ds.make.class({
