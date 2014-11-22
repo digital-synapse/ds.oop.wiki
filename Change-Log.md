@@ -1,4 +1,4 @@
-* 11/21/14: Added support for constructorless classes
-* 11/18/14: Added namespace support
-* 11/01/14: Added bi-directional enum support
-*         : ds.oop on github! 
+* 11/21/2014: Added support for constructorless classes
+* 11/18/2014: Added namespace support
+* 11/01/2014: Added bi-directional enum support
+* 10/01/2014: ds.oop on github! 
