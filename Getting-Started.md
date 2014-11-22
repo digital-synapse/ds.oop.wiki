@@ -3,10 +3,9 @@ Creating a class is simple. Here are the minimal requirements to define a class:
 
 	ds.make.class({
 	    type: 'MyClass',              /* The type name - always required */
-	    constructor: function () { }  /* The constructor - always required */
 	});
 
-Thats it. just a constructor function and a type string. To create class member variables just use the this *  keyword inside of a class function.
+Thats it. just a type string! Now obviously that class isn't very interesting. Usually you will want to define a constructor and some functions in the class. To create class member variables just use the this *  keyword inside of a class function.
 
 	var Color = ds.make.class({
 	    type: 'Color',
