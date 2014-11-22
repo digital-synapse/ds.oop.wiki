@@ -8,6 +8,12 @@ This function accepts an object that will be used to construct the class.
 * **constructor `<function> (optional)`**  
   this is the optional constructor function
 
+* **inherits `<object|array> (optional)`**  
+  specifies classes that should be inherited
+
+* **implements `<object|array> (optional)`**  
+  specifies interfaces that should be enforced
+
 ###Example Usage
     ds.make.class({
         type: 'System.Utils.Logger',
