@@ -11,8 +11,12 @@ This function accepts an object that will be used to construct the class.
 ###Example Usage
     ds.make.class({
         type: 'System.Utils.Logger',
-        constructor: function(useConsole){ this.useConsole=useConsole; },
-        log: function(str){ if (this.useConsole) console.log(str); }
+        constructor: function(useConsole){ 
+            this.useConsole=useConsole; 
+        },
+        log: function(str){ 
+            if (this.useConsole) console.log(str); 
+        }
     }) 
 
     var write = new System.Utils.Logger(true);
