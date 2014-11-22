@@ -9,5 +9,5 @@ The purpose of the oop library is to make writing and maintaining classes in jav
 In addition, ds.oop allows you to write **significantly** less code. This translates to faster load times for your js files. The result? Code using ds.oop will load/initalize faster than vanilla javascript in almost all cases not to mention making your code far more readable, maintainable, and modular.
 
 ###Table of Contents
-[[Change Log]]
-[[Getting Started]]
+* [[Change Log]]
+* [[Getting Started]]
