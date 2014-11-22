@@ -22,4 +22,4 @@ This function accepts an object that will be used to construct the class.
     var write = new System.Utils.Logger(true);
     write.log('Hello ds.oop!');
 
-(Back to Home)[Home]
+[Back to Home](Home)
