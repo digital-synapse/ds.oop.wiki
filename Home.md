@@ -11,4 +11,7 @@ In addition, ds.oop allows you to write **significantly** less code. This transl
 ###Table of Contents
 * [[Change Log]]
 * [[Getting Started]]
-* [[Documentation]]
+###Documentation
+* [[ds.make.class]]
+* [[ds.make.enum]]
+* [[ds.make.namespace]]
