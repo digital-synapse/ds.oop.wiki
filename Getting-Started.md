@@ -88,3 +88,5 @@ Hopefully you are starting to see how ds.oop can help you write javascript code 
 If you like this project feel free to send me an email:
 
     digital.synapse.software [ಠ_ಠ] gmail.com
+
+[Back to Home](Home)
