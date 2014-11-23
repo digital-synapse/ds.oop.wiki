@@ -1,5 +1,6 @@
-## ds.make.class( object )
-## ds.make.static.class( object )
+## ds.make.class
+    ds.make.class( object )
+    ds.make.static.class( object )
 This function accepts an object that will be used to construct the class.
 
 ###Arguments
@@ -19,7 +20,7 @@ This function accepts an object that will be used to construct the class.
 * **implements `<object|array> (optional)`**  
   specifies interfaces that should be enforced
 
-###Example Usage
+###Example Class
     ds.make.class({
         type: 'System.Utils.Logger',
         constructor: function(useConsole){ 
