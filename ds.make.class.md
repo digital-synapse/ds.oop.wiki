@@ -1,7 +1,12 @@
 ## ds.make.class( object )
+## ds.make.static.class( object )
 This function accepts an object that will be used to construct the class.
 
-###Object Arguments
+###Arguments
+* **object**  
+  this is the class definition. see object options below
+
+###Object Options
 * **type `<string>`**  
   used to name the class/namespace
 
@@ -23,9 +28,18 @@ This function accepts an object that will be used to construct the class.
         log: function(str){ 
             if (this.useConsole) console.log(str); 
         }
-    }) 
+    }); 
 
     var write = new System.Utils.Logger(true);
     write.log('Hello ds.oop!');
+
+###Example Static Class
+    ds.make.static.class({
+        type: 'System.Utils.Logger',
+        log: function(str){ 
+            console.log(str); 
+        }
+    });
+    System.Utils.Logger.log('Hello ds.oop!');
 
 [Back to Home](Home)
