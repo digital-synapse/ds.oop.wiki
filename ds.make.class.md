@@ -12,13 +12,19 @@ This function accepts an object that will be used to construct the class.
   used to name the class/namespace
 
 * **constructor `<function> (optional)`**  
-  this is the optional constructor function
+  this is the optional constructor function.
 
 * **inherits `<object|array> (optional)`**  
-  specifies classes that should be inherited
+  specifies classes that should be inherited.
 
 * **implements `<object|array> (optional)`**  
-  specifies interfaces that should be enforced
+  specifies interfaces that should be enforced.
+
+* **properties `<object> (optional)`**  
+  specifies public properties for the object. This is useful for initializing public properties to default values. Also, unlike public properties created with `this.*`, members in the properties object can be inherited.
+
+###Returns
+* The class object 
 
 ###Example Class
     ds.make.class({
