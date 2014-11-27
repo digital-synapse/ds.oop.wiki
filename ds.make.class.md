@@ -49,4 +49,6 @@ This function accepts an object that will be used to construct the class.
     });
     System.Utils.Logger.log('Hello ds.oop!');
 
+For more information on ds.make.class check out the [[Getting Started]] Guide or the [[Tutorial]]
+
 [Back to Home](Home)
