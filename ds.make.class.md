@@ -1,15 +1,11 @@
 ## ds.make.class
-    ds.make.class( object )
-    ds.make.static.class( object )
+    ds.make.class( options )
+    ds.make.static.class( options )
 This function accepts an object that will be used to construct the class.
 
-###Arguments
-* **object**  
-  this is the class definition. see object options below
-
-###Object Options
-* **type `<string>`**  
-  used to name the class/namespace
+###Options
+* **type `<string> (optional)`**  
+  used to name the class/namespace. If omitted, no type or namespace will be created. This is useful if you want to use dependency injection or some other means rather than namespacing to control access to the class.
 
 * **constructor `<function> (optional)`**  
   this is the optional constructor function.
