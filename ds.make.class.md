@@ -16,8 +16,11 @@ This function accepts an object that will be used to construct the class.
 * **implements `<object|array> (optional)`**  
   specifies interfaces that should be enforced.
 
-* **properties `<object> (optional)`**  
-  specifies public properties for the object. This is useful for initializing public properties to default values. Also, unlike public properties created with `this.*`, members in the properties object can be inherited.
+* **public `<object> (optional)`**  
+  specifies public properties for the object. This is useful for initializing public properties to default values. Also, unlike public properties created with `this.*`, members in the public object can be inherited.
+
+* **private `<object> (optional)`**  
+  specifies private properties for the object. This is useful for initializing private properties to default values. These properties are not enumerable and will not be serialized.
 
 ###Returns
 * The class object 
