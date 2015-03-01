@@ -1,0 +1,22 @@
+## ds.module( modulename, dependencies )
+This function accepts a string that will be used to create or append to a module. Note: This is similar to module in angularJS. If you are using angular you should use angular.module instead as the 2 are incompatible.
+
+###Arguments
+* **modulename `<string>`**  
+  a unique name for this module
+
+* **dependencies `<array> (optional)`**  
+  this is the list of module dependencies
+
+###Returns
+* ** module scope `<object>`**
+  the return object contains 2 functions
+
+###Example Usage
+    ds.module('ModuleUtils', []); // Define a new module
+    // ...
+    ds.module('Module', ['ModuleUtils']);  // Define another module. Module has access to ModuleUtils
+    // ...
+    ds.module('Module')   // Add thing to an existing module
+
+[Back to Home](Home)
