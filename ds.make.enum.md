@@ -12,6 +12,8 @@ The object should be a simple unnested object with properties.
     }); 
 
     console.log( COLOR.RED );    // prints 'red'
+    console.log( COLOR['RED'] ); // prints 'red'
+    console.log( COLOR.red );    // prints 'RED'
     console.log( COLOR['red'] ); // prints 'RED'
 
 [Back to Home](Home)
