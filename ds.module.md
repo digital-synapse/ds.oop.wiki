@@ -1,5 +1,5 @@
 ## ds.module( modulename, dependencies )
-This function accepts a string that will be used to create or append to a module. Note: This is similar to module in angularJS. If you are using angular you should use angular.module instead as the 2 are incompatible.
+This function accepts a string that will be used to create or append to a module. Note: This is similar to module in angularJS. If you are using angular you should use angular.module() instead. 
 
 ###Arguments
 * **modulename `<string>`**  
