@@ -9,9 +9,11 @@ This function accepts a string that will be used to create or append to a module
   this is the list of module dependencies
 
 ###Returns
-* ** module scope `<object>`**
+* **module scope `<object>`**
   the return object contains 2 functions
-
+  * controller( name, dependencies )
+  * factory( name, dependencies ) 
+ 
 ###Example Usage
     ds.module('ModuleUtils', []); // Define a new module
     // ...
