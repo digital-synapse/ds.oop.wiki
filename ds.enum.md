@@ -1,11 +1,11 @@
-## ds.make.enum( object )
+## ds.enum( object )
 This function accepts an object that will be used to construct the enumerator. This enumerator may be used as both a collection and as an object.
 
 ###Object Arguments
 The object should be a simple unnested object with properties.
 
 ###Example Usage
-    var COLOR = ds.make.enum({
+    var COLOR = ds.enum({
         RED: 'red',
         GREEN: 'green',
         BLUE: 'blue'
