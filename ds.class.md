@@ -26,8 +26,7 @@ This function accepts an object that will be used to construct the class.
 * The class object 
 
 ###Example Class
-    ds.class({
-        type: 'System.Utils.Logger',
+    var Logger = ds.class({
         constructor: function(useConsole){ 
             this.useConsole=useConsole; 
         },
@@ -36,18 +35,17 @@ This function accepts an object that will be used to construct the class.
         }
     }); 
 
-    var write = new System.Utils.Logger(true);
+    var write = new Logger(true);
     write.log('Hello ds.oop!');
 
 ###Example Static Class
-    ds.static.class({
-        type: 'System.Utils.Logger',
+    var Logger = ds.static.class({
         log: function(str){ 
             console.log(str); 
         }
     });
-    System.Utils.Logger.log('Hello ds.oop!');
+    Logger.log('Hello ds.oop!');
 
-For more information on ds.make.class check out the [[Getting Started]] Guide or the [[Tutorial]]
+For more information on ds.class check out the [[Getting Started]] Guide or the [[Tutorial]]
 
 [Back to Home](Home)
