@@ -10,7 +10,7 @@ The returned class object can new be "newed" Now obviously that class isn't very
 	var Color = ds.make.class({
 	    type: 'Color',
 	    constructor: function (r,g,b) { 
-		this.r = r;                     /* now r,g, and b are available to   */
+                this.r = r;                     /* now r,g, and b are available to   */
 		this.g = g;                     /* other methods in the Color class  */
 		this.b = b;                     
 	    }
