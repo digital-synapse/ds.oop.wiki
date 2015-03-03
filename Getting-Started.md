@@ -1,5 +1,5 @@
 To get started include [ds.min.js](https://github.com/digital-synapse/ds.oop/blob/master/ds.min.js)
-Creating a class is simple. Just call the ds.class() function and pass it a construct object. For example:
+Creating a class is simple. Just call the class() function and pass it a construct object. For example:
 
 	ds.class({
 	    type: 'MyClass',              /* The optional type name */
