@@ -13,8 +13,8 @@ In addition, ds.oop allows you to write **significantly** less code. This transl
 * [[Getting Started]]
 
 ###Documentation
-* [[ds.make.class]]
-* [[ds.make.enum]]
+* [[ds.class]]
+* [[ds.enum]]
 * [[ds.type]]
 * [[ds.isArray]]
 * [[ds.isFunction]]
