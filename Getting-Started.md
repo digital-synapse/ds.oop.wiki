@@ -7,29 +7,25 @@ Creating a class is simple. Just call the class() function and pass it a constru
 
 The returned class object can new be "newed" Now obviously that class isn't very interesting. Usually you will want to define a constructor and some functions in the class. To create class member variables just use the this *  keyword inside of a class function.
 
-	var Color = ds.make.class({
-	    type: 'Color',
-	    constructor: function (r,g,b) { 
-                this.r = r;                     /* now r,g, and b are available to   */
-		this.g = g;                     /* other methods in the Color class  */
-		this.b = b;                     
-	    }
-	});
-	var red = new Color(255,0,0);   // using the new keyword to instantiate the class
+    var Color = ds.make.class({
+        type: 'Color',
+        constructor: function (r,g,b) { 
+            this.r = r;                     /* now r,g, and b are available to   */
+            this.g = g;                     /* other methods in the Color class  */
+            this.b = b;                     
+        }
+    });
+    var red = new Color(255,0,0);   // using the new keyword to instantiate the class
 
 A class can contain any functions you want. For example, you may want to add a function that returns the luminance of your color...
 
-	var Color = ds.make.class({
-	    type: 'Color',
-	    constructor: function (r,g,b) { 
-		this.r = r;                     /* now r,g, and b are available to   */
-		this.g = g;                     /* other methods in the Color class  */
-		this.b = b;                     
-	    },
-            lum: function(){
-                return this.r + this.r + this.g + this.g + this.g + this.b * 0.166;
-            }
-	});
+    var Color = ds.make.class({
+        type: 'Color',
+        constructor: function (r,g,b) { /*  ...  */ },
+        lum: function(){
+            return this.r + this.r + this.g + this.g + this.g + this.b * 0.166;
+        }
+    });
 
 One of the best ways to create reusable code is to use class inheritance. A class can inherit the methods *  from any other classes you create. The is achieved by using the 'inherits' property which accepts a class * object or array of class objects as a parameter:
 
