@@ -22,5 +22,5 @@ In addition, ds.oop allows you to write **significantly** less code. This transl
 * [[ds.isNull]]
 * [[ds.isUndefined]]
 * [[ds.module]]
-* [[ds.module.factory]]
-* [[ds.module.controller]]
+* [[ds.extend]]
+* [[ds.copy]]
