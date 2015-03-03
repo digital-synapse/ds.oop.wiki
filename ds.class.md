@@ -1,6 +1,6 @@
-## ds.make.class
-    ds.make.class( options )
-    ds.make.static.class( options )
+## ds.class
+    ds.class( options )
+    ds.static.class( options )
 This function accepts an object that will be used to construct the class.
 
 ###Options
@@ -26,7 +26,7 @@ This function accepts an object that will be used to construct the class.
 * The class object 
 
 ###Example Class
-    ds.make.class({
+    ds.class({
         type: 'System.Utils.Logger',
         constructor: function(useConsole){ 
             this.useConsole=useConsole; 
@@ -40,7 +40,7 @@ This function accepts an object that will be used to construct the class.
     write.log('Hello ds.oop!');
 
 ###Example Static Class
-    ds.make.static.class({
+    ds.static.class({
         type: 'System.Utils.Logger',
         log: function(str){ 
             console.log(str); 
