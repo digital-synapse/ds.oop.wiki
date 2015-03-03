@@ -7,7 +7,7 @@ This function provides deep object copy/merge functionality with some extra opti
 * **dest `<object|array>`**  
   the destination object
 * **blacklist `<array> optional`**  
-  an array of property names to ignore (will not be copied)
+  an array of property names that should not be copied
 * **addonly `<bool> optional`**  
   will copy only properties/indexes that do not exist in dest
 
