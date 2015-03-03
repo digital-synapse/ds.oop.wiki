@@ -1,11 +1,11 @@
 To get started include [ds.oop.min.js](https://github.com/digital-synapse/ds.oop/blob/master/ds.oop.min.js)
-Creating a class is simple. Here are the minimal requirements to define a class:
+Creating a class is simple. Just call the ds.class() function and pass it a construct object. For example:
 
-	ds.make.class({
-	    type: 'MyClass',              /* The type name - always required */
+	ds.class({
+	    type: 'MyClass',              /* The optional type name */
 	});
 
-Thats it. just a type string! Now obviously that class isn't very interesting. Usually you will want to define a constructor and some functions in the class. To create class member variables just use the this *  keyword inside of a class function.
+The returned class object can new be "newed" Now obviously that class isn't very interesting. Usually you will want to define a constructor and some functions in the class. To create class member variables just use the this *  keyword inside of a class function.
 
 	var Color = ds.make.class({
 	    type: 'Color',
@@ -17,7 +17,21 @@ Thats it. just a type string! Now obviously that class isn't very interesting. U
 	});
 	var red = new Color(255,0,0);   // using the new keyword to instantiate the class
 
-One of the best ways to create reusable code is to use class inheritance. A class can inherit the methods *  from any other classes you create. The is achieved by using the 'inherits' property which accepts a class *  object or array of class objects as a parameter:
+A class can contain any functions you want. For example, you may want to add a function that returns the luminance of your color...
+
+	var Color = ds.make.class({
+	    type: 'Color',
+	    constructor: function (r,g,b) { 
+		this.r = r;                     /* now r,g, and b are available to   */
+		this.g = g;                     /* other methods in the Color class  */
+		this.b = b;                     
+	    },
+            lum: function(){
+                return this.r + this.r + this.g + this.g + this.g + this.b * 0.166;
+            }
+	});
+
+One of the best ways to create reusable code is to use class inheritance. A class can inherit the methods *  from any other classes you create. The is achieved by using the 'inherits' property which accepts a class * object or array of class objects as a parameter:
 
 	var a= ds.make.class({
 	    type: 'a',
@@ -68,9 +82,7 @@ Hopefully you are starting to see how ds.oop can help you write javascript code 
 
 ##Notes
 
-* ds.oop uses future reserved keywords *intentionally* to make the purpose of the code more intuitive and easier to read. The future reserved keywords being used are 'enum', 'implements', and 'class'. Feel free to do a find and replace in ds.oop.min.js if you would prefer to use substitutes for these.
-
-* ds.min.js is the full ds library. It includes several collection classes such as List, Queue, Stack, Dictionary, and Tree as well as some other helper functions and basic polyfills. If you just want the OOP framework use ds.oop.min.js instead. 
+* ds.oop uses future reserved keywords *intentionally* to make the purpose of the code more intuitive and easier to read. The future reserved keywords being used are 'enum', 'implements', 'class', 'public' and 'private'. Feel free to do a find and replace in ds.oop.min.js if you would prefer to use substitutes for these.
 
 If you like this project feel free to send me an email:
 
