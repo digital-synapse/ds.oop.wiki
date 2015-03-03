@@ -1,4 +1,4 @@
-To get started include [ds.oop.min.js](https://github.com/digital-synapse/ds.oop/blob/master/ds.oop.min.js)
+To get started include [ds.min.js](https://github.com/digital-synapse/ds.oop/blob/master/ds.min.js)
 Creating a class is simple. Just call the ds.class() function and pass it a construct object. For example:
 
 	ds.class({
@@ -82,7 +82,7 @@ Hopefully you are starting to see how ds.oop can help you write javascript code 
 
 ##Notes
 
-* ds.oop uses future reserved keywords *intentionally* to make the purpose of the code more intuitive and easier to read. The future reserved keywords being used are 'enum', 'implements', 'class', 'public' and 'private'. Feel free to do a find and replace in ds.oop.min.js if you would prefer to use substitutes for these.
+* ds.oop uses future reserved keywords *intentionally* to make the purpose of the code more intuitive and easier to read. The future reserved keywords being used are 'enum', 'implements', 'class', 'public' and 'private'. Feel free to do a find and replace in ds.min.js if you would prefer to use substitutes for these.
 
 If you like this project feel free to send me an email:
 
