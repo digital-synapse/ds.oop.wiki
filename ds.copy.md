@@ -1,4 +1,4 @@
-## ds.copy( src, dest, ignore, addonly, enumerable )
+## ds.copy( src, dest, ignore, addonly)
 This function provides deep object copy functionality with some extra options.
 
 ###Arguments
@@ -10,7 +10,6 @@ This function provides deep object copy functionality with some extra options.
   an array of property names to ignore 
 * **addonly `<bool> optional`**  
   will copy properties/indexes that do not exist in dest
-* **enumerable`<bool> optional`**  
 
 ###Returns
 * **dest `<object|array>`**
