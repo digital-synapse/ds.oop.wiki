@@ -78,7 +78,8 @@ Hopefully you are starting to see how ds.oop can help you write javascript code 
 
 ##Notes
 
-* ds.oop uses future reserved keywords *intentionally* to make the purpose of the code more intuitive and easier to read. The future reserved keywords being used are 'enum', 'implements', 'class', 'public' and 'private'. Feel free to do a find and replace in ds.min.js if you would prefer to use substitutes for these.
+* ds.oop does not have a $super object like prototype.js. (Since multiple-inheritance is allowed how would $super know what to point at?) therefore if you override a base method the only way to access it is thorough the prototype like this: base.prototype.method.call(this, arg1, arg2, argN...);
+* ds.oop does not support constructor inheritance. If you have common functionality you should put it into a method.
 
 If you like this project feel free to send me an email:
 
