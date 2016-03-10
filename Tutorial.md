@@ -5,8 +5,7 @@ OOP is an important programming concept that many javascript developers never bo
 
 ds.oop is all about making oop in javascript simpler and easier to use so lets get right into it and see how simple it is to write object oriented javascript. So lets make a class...
 
-[classes and inheritance](https://www.youtube.com/watch?v=pZEVI_F2Oww&feature=youtu.be&hd=1)
-
-[interfaces and code contracts](https://www.youtube.com/watch?v=qYh1lVYxm5c&feature=youtu.be&hd=1)
+  * [classes and inheritance](https://www.youtube.com/watch?v=pZEVI_F2Oww&feature=youtu.be&hd=1)
+  * [interfaces and code contracts](https://www.youtube.com/watch?v=qYh1lVYxm5c&feature=youtu.be&hd=1)
 
 [Back to Home](Home)
