@@ -1,3 +1,4 @@
+* 03/10/2016: ds.oop added to npm
 * 12/10/2014: Added support for public/private (non-enumerable) properties. 
 * 11/23/2014: Added support for static classes
 * 11/21/2014: Added support for constructorless classes
