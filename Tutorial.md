@@ -7,5 +7,6 @@ ds.oop is all about making oop in javascript simpler and easier to use so lets g
 
   * [classes and inheritance](https://www.youtube.com/watch?v=pZEVI_F2Oww&feature=youtu.be&hd=1)
   * [interfaces and code contracts](https://www.youtube.com/watch?v=qYh1lVYxm5c&feature=youtu.be&hd=1)
+  * [dependency injection](https://www.youtube.com/watch?v=-DFcYCNV5NQ&hd=1)
 
 [Back to Home](Home)
